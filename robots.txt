@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yasirrehmanreal.github.io/sitemap.xml
